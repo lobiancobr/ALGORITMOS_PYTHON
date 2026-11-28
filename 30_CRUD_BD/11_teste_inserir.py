@@ -1,0 +1,1 @@
+inserir("João Fatec", 30, "Carapicuíba")
